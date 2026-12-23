@@ -1,7 +1,9 @@
 """What Your Empty Mug Texts You at 3 PM.
 
 One line of comedy: a text message from an empty desk mug to its drinker
-at 3 PM, begging for an afternoon refill. Deterministic: the same single
+at 3 PM, begging for an afternoon refill. The mug speaks in a deadpan,
+slightly passive-aggressive voice — the kind of text a desk object would
+send after an hour of being ignored at the 3 PM slump. Deterministic: the same single
 line is written on every run, with no network, no randomness and no input.
 """
 
